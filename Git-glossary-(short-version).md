@@ -1,5 +1,3 @@
-# <img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="Git logo" height="46px"/> Git Glossary (short version)
-
 On [git-scm.com](https://git-scm.com/) a complete Git glossary is provided. We quote this website but list only the meaning of the most important terms. Visit [git-scm.com/docs/gitglossary](https://git-scm.com/docs/gitglossary) to get the full list. Some more or solely GitHub related descriptions are taken from [help.github.com/articles/github-glossary](https://help.github.com/articles/github-glossary/).
 
 * ### bare repository
