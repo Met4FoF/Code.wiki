@@ -1,4 +1,15 @@
+# Introduction
+
 On [git-scm.com](https://git-scm.com/) a complete Git glossary is provided. We quote this website but list only the meaning of the most important terms. Visit [git-scm.com/docs/gitglossary](https://git-scm.com/docs/gitglossary) to get the full list. Some more or solely GitHub related descriptions are taken from [help.github.com/articles/github-glossary](https://help.github.com/articles/github-glossary/).
+
+A good overview of the Git Client-Host communication commands is given by [Oliver Steele](https://blog.osteele.com/) in this image:
+![Git communication commands](https://images.osteele.com/2008/git-transport.png)
+
+and for a general Git workflow in this image:
+
+![Possible Git workflow](https://images.osteele.com/2008/git-workflow.png).
+
+# Glossary
 
 * ### bare repository
 
