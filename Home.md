@@ -2,6 +2,12 @@
 
 # Welcome to the Met4FoF code wiki!
 
+## Content
+
+*   [Introduction](#Introduction)
+*   [Step-by-step guide](#Step-by-step-guide)
+*   [Useful links](#Useful-links)
+
 ## Introduction
 
 Here you will be provided additional information around code writing and development in the EMPIR project 17IND12 Met4FoF.
