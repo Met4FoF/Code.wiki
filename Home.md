@@ -24,9 +24,11 @@ The installation of Git for all platforms is very well described [here](https://
 
 ### Miniconda
 
-We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/), to create a flexible and updatable runtime environment for [Python](https://www.python.org/).
+We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/) in this guide, to create a flexible and updatable runtime environment for [Python](https://www.python.org/).
 
 There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html).
+
+In case you already have a current Python implementation running you could skip this step.
 
 
 
