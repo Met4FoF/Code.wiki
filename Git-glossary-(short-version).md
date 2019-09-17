@@ -42,7 +42,7 @@ and for a general Git workflow in this image:
 
   As a verb: The action of storing a new snapshot of the project’s state in the Git history, by creating a new commit representing the current state of the [index](#index) and advancing [HEAD](#head-1) to point at the new commit.
 
-* ### contributor 
+* ### contributor
 
   A contributor is someone who has contributed to a project by having a [pull request](#pull-request) [merged](#merge) but does not have [collaborator](#collaborator) access.
 
