@@ -4,7 +4,7 @@
 
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
-*   [Git](#Git)
+    *   [Git](#Git)
 *   [Useful links](#Useful-links)
 
 ## Introduction
