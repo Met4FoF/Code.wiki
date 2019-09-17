@@ -8,7 +8,7 @@ A good overview of the Git Client-Host communication commands is given by [Olive
 
 and for a general Git workflow in this image:
 
-![Possible Git workflow](https://images.osteele.com/2008/git-workflow.png).
+![Possible Git workflow](https://images.osteele.com/2008/git-workflow.png)
 
 # Glossary
 
