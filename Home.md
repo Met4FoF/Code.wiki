@@ -4,19 +4,23 @@
 
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
+*   [Git](#Git)
 *   [Useful links](#Useful-links)
 
 ## Introduction
 
 Here you will be provided additional information around code writing and development in the EMPIR project 17IND12 Met4FoF.
 
-On the following pages you will find step by step instructions for a quick start working with the project code and useful links to help you on your way with Git and other mandatory tools for the software development in the project.
+On the following pages you will find step by step instructions for a quick start working with the project's code and useful links to help you on your way with Git and other mandatory tools for the software development in the project.
 
 ## Step-by-step guide
 
 We start with the installation of the mandatory tools and then install and configure recommended tools to work with the code.
 
-The installation of Git for all possible platforms is well described here.
+### Git
+
+The installation of Git for all platforms is very well described [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+
 
 We need a current Python implementation and use Miniconda, a slimmed down version of Anaconda, to create a flexible and updatable runtime environment for Python.
 
