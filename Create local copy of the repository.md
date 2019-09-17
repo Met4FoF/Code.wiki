@@ -1,4 +1,3 @@
-# Create local copy of the repository
 <img width="300" align="right" alt="Git clone" src="https://git-scm.com/book/en/v2/images/centralized_workflow.png"/>
 
 To view the code or work on it on your local machine you create a copy of the repository from GitHub ideally by cloning it with Git. This way you ensure that you are always able to easily integrate the latest upstream changes.
