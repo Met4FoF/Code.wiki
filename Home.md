@@ -26,4 +26,6 @@ Finally, we show you how to install and set up PyCharm.
 
 In addition, this wiki includes
 
-Checkout our [Git glossary](https://github.com/Met4FoF/Code/wiki/Git-glossary-(short-version)) to get started.
+## Useful links
+
+Checkout our [Git glossary](https://github.com/Met4FoF/Code/wiki/Git-glossary-(short-version)) to get insights in the Git vocabulary.
