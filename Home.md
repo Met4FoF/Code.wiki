@@ -28,7 +28,7 @@ The installation of Git for all platforms is very well described [here](https://
 
 ### Create local copy of the repository
 
-Once Git is installed, you are ready to [create a local copy of the repository](Clone_the_repository) and take a first glance at the code.
+Once Git is installed, you are ready to [create a local copy of the repository](Create-local-copy-of-the-repository) and take a first glance at the code.
 
 ### Install Miniconda
 
