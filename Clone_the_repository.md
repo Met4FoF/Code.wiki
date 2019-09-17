@@ -1,4 +1,4 @@
-<img align="right" alt="Git clone" src="https://git-scm.com/book/en/v2/images/centralized_workflow.png"/>
+<img width="300" align="right" alt="Git clone" src="https://git-scm.com/book/en/v2/images/centralized_workflow.png"/>
 
 # Create local copy of the repository
 
