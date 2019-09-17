@@ -1,5 +1,29 @@
-Welcome to the Met4FoF code wiki!
+<img align="right" alt="Met4FoF logo" src="https://avatars1.githubusercontent.com/u/40608986?s=200&v=4"/>
+
+# Welcome to the Met4FoF code wiki!
+
+## Introduction
 
 Here you will be provided additional information around code writing and development in the EMPIR project 17IND12 Met4FoF.
+
+On the following pages you will find step by step instructions for a quick start working with the project code and useful links to help you on your way with Git and other mandatory tools for the software development in the project.
+
+## Step-by-step guide
+
+We start with the installation of the mandatory tools and then install and configure recommended tools to work with the code.
+
+The installation of Git for all possible platforms is well described here.
+
+We need a current Python implementation and use Miniconda, a slimmed down version of Anaconda, to create a flexible and updatable runtime environment for Python.
+
+We then create a virtual environment with Miniconda to provide the currently needed packages of our project code.
+
+On the command line we can then execute all parts of the project code.
+
+To work on the code, we recommend installing the IDE PyCharm Community Edition, because it offers an excellent integration of virtual environments (of any kind) and comes with the most advanced coding tools.
+
+Finally, we show you how to install and set up PyCharm.
+
+In addition, this wiki includes
 
 Checkout our [Git glossary](https://github.com/Met4FoF/Code/wiki/Git-glossary-(short-version)) to get started.
