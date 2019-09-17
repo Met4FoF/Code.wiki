@@ -4,8 +4,13 @@
 
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
-    *   [Git](#Git)
-    *   [Miniconda](#Miniconda)
+    1.  [Install Git](#Install-Git)
+    1.  [Create local copy of the code](#Create-local-copy-of-the-code)
+    1.  [Install Miniconda](#Install-Miniconda)
+    1.  [Create virtual environment](#Create-virtual-environment)
+    1.  [Ready for CLI executions](#Ready-for-CLI-executions)
+    1.  [Prepare an IDE](#Prepare-an-IDE)
+        *   [Install PyCharm](#Install-PyCharm)
 *   [Useful links](#Useful-links)
 
 ## Introduction
@@ -18,11 +23,15 @@ On the following pages you will find step by step instructions for a quick start
 
 We start with the installation of the mandatory tools and then install and configure recommended tools to work with the code.
 
-### Git
+### Install Git
 
 The installation of Git for all platforms is very well described [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-### Miniconda
+### Create local copy of the code
+
+Once Git is installed, you are ready to create a local copy of the repository and take a first glance at the code.
+
+### Install Miniconda
 
 We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/) in this guide, to create a flexible and updatable runtime environment for [Python](https://www.python.org/).
 
@@ -30,17 +39,21 @@ There are excellent [installation instructions in the official docs](https://con
 
 In case you already have a current Python implementation running you could skip this step.
 
+### Create virtual environment
 
+We then create a virtual environment with Miniconda to provide the currently needed packages of our project code. Detailed instructions and explanations you find on this wiki page.
 
-We then create a virtual environment with Miniconda to provide the currently needed packages of our project code.
+### Ready for CLI executions
 
-On the command line we can then execute all parts of the project code.
+On the command line we can then execute all parts of the project code and of yourse could use any tool we are used to for further development.
+
+### Prepare an IDE
 
 To work on the code, we recommend installing the IDE PyCharm Community Edition, because it offers an excellent integration of virtual environments (of any kind) and comes with the most advanced coding tools.
 
-Finally, we show you how to install and set up PyCharm.
+#### Install PyCharm
 
-In addition, this wiki includes
+Finally, we show you how to install and set up PyCharm.
 
 ## Useful links
 
