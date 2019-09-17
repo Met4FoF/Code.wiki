@@ -1,6 +1,5 @@
-<img align="right" alt="Met4FoF logo" src="https://avatars1.githubusercontent.com/u/40608986?s=200&v=4"/>
-
 # Welcome to the Met4FoF code wiki!
+<img align="right" alt="Met4FoF logo" src="https://avatars1.githubusercontent.com/u/40608986?s=200&v=4"/>
 
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
