@@ -5,6 +5,7 @@
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
     *   [Git](#Git)
+    *   [Miniconda](#Miniconda)
 *   [Useful links](#Useful-links)
 
 ## Introduction
@@ -21,8 +22,13 @@ We start with the installation of the mandatory tools and then install and confi
 
 The installation of Git for all platforms is very well described [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
+### Miniconda
 
-We need a current Python implementation and use Miniconda, a slimmed down version of Anaconda, to create a flexible and updatable runtime environment for Python.
+We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/), to create a flexible and updatable runtime environment for [Python](https://www.python.org/).
+
+There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html).
+
+
 
 We then create a virtual environment with Miniconda to provide the currently needed packages of our project code.
 
