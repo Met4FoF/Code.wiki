@@ -2,8 +2,6 @@
 
 # Welcome to the Met4FoF code wiki!
 
-## Content
-
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
 *   [Useful links](#Useful-links)
