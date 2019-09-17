@@ -4,7 +4,7 @@
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
     1.  [Install Git](#Install-Git)
-    1.  [Create local copy of the code](#Create-local-copy-of-the-code)
+    1.  [Create local copy of the repository](#Create-local-copy-of-the-repository)
     1.  [Install Miniconda](#Install-Miniconda)
     1.  [Create virtual environment](#Create-virtual-environment)
     1.  [Ready for CLI executions](#Ready-for-CLI-executions)
@@ -26,9 +26,9 @@ We start with the installation of the mandatory tools and then install and confi
 
 The installation of Git for all platforms is very well described [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
 
-### Create local copy of the code
+### Create local copy of the repository
 
-Once Git is installed, you are ready to create a local copy of the repository and take a first glance at the code.
+Once Git is installed, you are ready to [create a local copy of the repository](Clone_the_repository) and take a first glance at the code.
 
 ### Install Miniconda
 
