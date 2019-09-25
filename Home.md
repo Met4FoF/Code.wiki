@@ -4,6 +4,7 @@
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
     1.  [Install Git](#Install-Git)
+    1.  [Install Git Client (optional)](#Install-Git-Client-(optional))
     1.  [Create local copy of the repository](#Create-local-copy-of-the-repository)
     1.  [Install Miniconda](#Install-Miniconda)
     1.  [Create virtual environment](#Create-virtual-environment)
@@ -25,6 +26,14 @@ We start with the installation of the mandatory tools and then install and confi
 ### Install Git
 
 The installation of Git for all platforms is very well described [here](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git).
+
+### Install Git Client (optional)
+
+The installation of a sophisticated Git GUI can drastically simplify the work with Git. A first overview of available software is provided [here](https://git-scm.com/download/gui/l). We made very good experiences with
+
+*   [SourceTree](https://sourcetreeapp.com/)
+*   [Gitkraken](https://www.gitkraken.com/)
+*   [PyCharm Git](https://www.jetbrains.com/pycharm/download/) integration
 
 ### Create local copy of the repository
 
