@@ -4,7 +4,7 @@
 *   [Introduction](#Introduction)
 *   [Step-by-step guide](#Step-by-step-guide)
     1.  [Install Git](#Install-Git)
-    1.  [Install Git Client (optional)](#Install-Git-Client-(optional))
+    1.  [Install Git Client (optional)](#Install-Git-Client-optional)
     1.  [Create local copy of the repository](#Create-local-copy-of-the-repository)
     1.  [Install Miniconda](#Install-Miniconda)
     1.  [Create virtual environment](#Create-virtual-environment)
