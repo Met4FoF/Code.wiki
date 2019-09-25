@@ -41,7 +41,7 @@ Once Git is installed, you are ready to [create a local copy of the repository](
 
 ### Install Miniconda
 
-We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/) in this guide, to create a flexible and updatable runtime environment for [Python](https://www.python.org/).
+We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and in this guide use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/), to create a flexible and updatable runtime environment for [Python](https://www.python.org/).
 
 There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html).
 
@@ -49,7 +49,7 @@ In case you already have a current Python implementation running you could skip 
 
 ### Create virtual environment
 
-We then create a virtual environment with Miniconda to provide the currently needed packages of our project code. Detailed instructions and explanations you find on this wiki page.
+We then create a virtual environment with Miniconda (alternatively using `pip`) to provide the currently needed packages of our project code. Detailed instructions and explanations you find on this wiki page.
 
 ### Ready for CLI executions
 
