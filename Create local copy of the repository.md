@@ -18,7 +18,6 @@ where `Met4FoF_Code` in the command stands for the folder you want the repositor
 
 ## Deal with empty submodules' folders
 
-
 If you used a [GUI client](Home#Install-Git-Client-optional) or otherwise missed the option `--recurse-submodules`, the subfolders for the submodules will be empty. In this case navigate to the root folder of the repository and execute
 
 ```bash
