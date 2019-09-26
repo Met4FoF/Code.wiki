@@ -18,11 +18,12 @@ where `Met4FoF_Code` in the command stands for the folder you want the repositor
 
 ## Deal with empty submodules' folders
 
+
 If you used a [GUI client](Home#Install-Git-Client-optional) or otherwise missed the option `--recurse-submodules`, the subfolders for the submodules will be empty. In this case navigate to the root folder of the repository and execute
 
 ```bash
-git submodule init
-git submodule update
+$ git submodule init
+$ git submodule update
 ```
 
 This is further described in the section [*Cloning a Project with Submodules*](https://git-scm.com/book/tr/v2/Git-Tools-Submodules#) of the Git book.
