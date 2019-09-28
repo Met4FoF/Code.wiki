@@ -29,7 +29,7 @@ The installation of Git for all platforms is very well described [here](https://
 
 ### Install Git Client (optional)
 
-The installation of a sophisticated Git GUI can drastically simplify the work with Git. A first overview of available software is provided [here](https://git-scm.com/download/gui/l). We made very good experiences with
+The installation of a sophisticated Git GUI can drastically simplify the work with Git. An overview of available software is provided [here](https://git-scm.com/download/gui/l). We made very good experiences with
 
 *   [SourceTree](https://sourcetreeapp.com/)
 *   [Gitkraken](https://www.gitkraken.com/)
@@ -61,7 +61,20 @@ To work on the code, we recommend installing the IDE PyCharm Community Edition, 
 
 #### Install PyCharm
 
-Finally, we show how to install and set up PyCharm.
+(Comming soon: how to install and set up PyCharm)
+
+#### Activating conda environment in PyCharm
+
+After the environment has been created a new folder exists in your anaconda installation. To use this environment within PyCharm, the following steps have to be carried out:
+1. Open the *Preferences* pane in PyCharm
+2. In the navigation list on the list, go to "Project: <your_folder_name>"
+3. In *Project Interpreter* click on "Show all" in the drop-down menu
+4. Click the + on the bottom
+5. Choose the Met4FoF environment
+6. Back in the main *Preferences* window, go to *Project Structure*
+7. Activate the folders "agentMET4FOF", "Met4FoF-SmartUpUnit" and the folder "PyDynamic" as *Source*
+
+Now you should be able to run the examples from the sub-modules. Note that PyCharm updates the interpreter index. This can take some time.
 
 ## Useful links
 
