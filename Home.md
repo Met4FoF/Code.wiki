@@ -17,11 +17,11 @@
 
 Here you will be provided additional information around code writing and development in the EMPIR project 17IND12 Met4FoF.
 
-On the following pages you will find step by step instructions for a quick start working with the project's code and useful links to help you on your way with Git and other mandatory tools for the software development in the project.
+On the following pages, you will find step by step instructions for a quick start working with the project's code and useful links to help you on your way with Git and other mandatory tools for the software development in the project.
 
 ## Step-by-step guide
 
-We start with the installation of the mandatory tools and then install and configure recommended tools to work with the code.
+We start with the installation of the mandatory tools and then install and configure the recommended tools to work with the code.
 
 ### Install Git
 
@@ -35,7 +35,7 @@ The installation of a sophisticated Git GUI can drastically simplify the work wi
 *   [Gitkraken](https://www.gitkraken.com/)
 *   [PyCharm Git](https://www.jetbrains.com/pycharm/download/) integration
 
-### Create local copy of the repository
+### Create a local copy of the repository
 
 Once Git is installed, you are ready to [create a local copy of the repository](Create-local-copy-of-the-repository) and take a first glance at the code.
 
@@ -47,22 +47,22 @@ There are excellent [installation instructions in the official docs](https://con
 
 In case you already have a current Python implementation running you could skip this step.
 
-### Create virtual environment
+### Create a virtual environment
 
 We then create a virtual environment with Miniconda (alternatively using `pip`) to provide the currently needed packages of our project code. Detailed instructions and explanations you find on this wiki page.
 
 ### Ready for CLI executions
 
-On the command line we can then execute all parts of the project code and of yourse could use any tool we are used to for further development.
+On the command line we can then execute all parts of the project code and of course, could use any tool we are used to for further development.
 
 ### Prepare an IDE
 
-To work on the code, we recommend installing the IDE PyCharm Community Edition, because it offers an excellent integration of virtual environments (of any kind) and comes with the most advanced coding tools.
+To work on the code, we recommend installing the IDE PyCharm Community Edition, because it offers excellent integration of virtual environments (of any kind) and comes with the most advanced coding tools.
 
 #### Install PyCharm
 
-Finally, we show you how to install and set up PyCharm.
+Finally, we show how to install and set up PyCharm.
 
 ## Useful links
 
-Checkout our [Git glossary](https://github.com/Met4FoF/Code/wiki/Git-glossary-(short-version)) to get insights into the Git vocabulary.
+Check out our [Git glossary](https://github.com/Met4FoF/Code/wiki/Git-glossary-(short-version)) to get insights into the Git vocabulary.
