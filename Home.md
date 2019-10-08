@@ -33,7 +33,9 @@ The installation of a sophisticated Git GUI can drastically simplify the work wi
 
 *   [SourceTree](https://sourcetreeapp.com/)
 *   [Gitkraken](https://www.gitkraken.com/)
-*   [PyCharm](https://www.jetbrains.com/pycharm/download/) Git integration
+*   [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/) Git integration.
+
+Later in this step-by-step guide we will use PyCharm to execute the code and work on it, so you might want to try it, although the other two are even more intuitive and actually more powerful.
 
 ### Create a local copy of the repository
 
