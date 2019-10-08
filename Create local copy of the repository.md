@@ -26,3 +26,7 @@ $ git submodule update
 ```
 
 This is further described in the section [*Cloning a Project with Submodules*](https://git-scm.com/book/tr/v2/Git-Tools-Submodules#) of the Git book.
+
+## Proceed with the next step
+
+[Install Miniconda](Home#Install-Miniconda)
