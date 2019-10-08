@@ -11,6 +11,7 @@
     1.  [Ready for CLI executions](#Ready-for-CLI-executions)
     1.  [Prepare an IDE](#Prepare-an-IDE)
         *   [Install PyCharm](#Install-PyCharm)
+        *   [Activating conda environment in PyCharm](#Activating-conda-environment-in-PyCharm)
 *   [Useful links](#Useful-links)
 
 ## Introduction
