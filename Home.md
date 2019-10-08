@@ -37,7 +37,7 @@ The installation of a sophisticated Git GUI can drastically simplify the work wi
 
 Later in this step-by-step guide we will use PyCharm to execute the code and work on it, so you might want to try it, although the other two are even more intuitive and actually more powerful.
 
-### Create a local copy of the repository
+### Create local copy of the repository
 
 Once Git is installed, you are ready to [create a local copy of the repository](Create-local-copy-of-the-repository) and take a first glance at the code.
 
