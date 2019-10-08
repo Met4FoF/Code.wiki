@@ -36,4 +36,4 @@ Then activate the fresh environment as described in the [official docs](https://
 
 ## Proceed with the next step
 
-[Ready for CLI executions](#Ready-for-CLI-executions)
+[Ready for CLI executions](Home#Ready-for-CLI-executions)
