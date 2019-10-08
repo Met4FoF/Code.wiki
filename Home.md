@@ -45,7 +45,7 @@ Once Git is installed, you are ready to [create a local copy of the repository](
 
 We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and in this guide use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/), to create a flexible and updateable runtime environment for [Python](https://www.python.org/).
 
-There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html).
+There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html). If you are running Windows and prompted during the installation whether Miniconda shall be your default Python installation, you should answer *yes* if you want to use PyCharm later as recommended.
 
 In case you already have a current Python implementation running you could skip this step.
 
@@ -59,24 +59,25 @@ On the command line we can then execute all parts of the project code and of cou
 
 ### Prepare an IDE
 
-To work on the code, we recommend installing the IDE PyCharm Community Edition, because it offers excellent integration of virtual environments (of any kind) and comes with the most advanced coding tools.
+To work on the code, we recommend installing the IDE [PyCharm Community Edition](https://www.jetbrains.com/pycharm/download/), because it offers excellent integration of virtual environments (of any kind) and comes with the most advanced coding tools.
 
 #### Install PyCharm
 
-(Coming soon: how to install and set up PyCharm)
+First of all you should [download the installer](https://www.jetbrains.com/pycharm/download/) and follow the [platform specific installation instructions](https://www.jetbrains.com/help/pycharm/installation-guide.html).
 
 #### Activating conda environment in PyCharm
 
-After the environment has been created a new folder exists in your anaconda installation. To use this environment within PyCharm, the following steps have to be carried out:
-1. Open the *Preferences* pane in PyCharm
-2. In the navigation list on the list, go to "Project: <your_folder_name>"
-3. In *Project Interpreter* click on "Show all" in the drop-down menu
-4. Click the + on the bottom
-5. Choose the Met4FoF environment
-6. Back in the main *Preferences* window, go to *Project Structure*
-7. Activate the folders "agentMET4FOF", "Met4FoF-SmartUpUnit" and the folder "PyDynamic" as *Source*
+After the [PyCharm installation](#Install-PyCharm) and [the environment has been created](#Create-a-virtual-environment) a new folder exists in your anaconda installation. To use this environment within PyCharm you have to carry out the following steps, which are described in more detail and for all kinds of platforms and environments in the [official PyCharm docs](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html#add_new_project_interpreter):
 
-Now you should be able to run the examples from the sub-modules. Note that PyCharm updates the interpreter index. This can take some time.
+1.  Open the *Preferences* pane in PyCharm
+1.  In the navigation list on the list, go to "Project: <your_folder_name>"
+1.  In *Project Interpreter* click on "Show all" in the drop-down menu
+1.  Click the + on the bottom
+1.  Choose the Met4FoF environment
+1.  Back in the main *Preferences* window, go to *Project Structure*
+1.  Activate the folders "agentMET4FOF", "Met4FoF-SmartUpUnit" and the folder "PyDynamic" as *Source*
+
+Note that PyCharm updates the interpreter index. This can take some time. Afterwards you should be able to run the examples from the submodules and use all of the project's code.
 
 ## Useful links
 
