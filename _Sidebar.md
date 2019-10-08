@@ -10,5 +10,6 @@
 1.  [Ready for CLI executions](Home#Ready-for-CLI-executions)
 1.  [Prepare an IDE](Home#Prepare-an-IDE)
     *   [Install PyCharm](Home#Install-PyCharm)
+    *   [Activate conda environment in PyCharm](#Activate-conda-environment-in-PyCharm)
 
 ## [Git Glossary](Git-glossary-short-version)

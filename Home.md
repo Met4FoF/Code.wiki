@@ -11,7 +11,7 @@
     1.  [Ready for CLI executions](#Ready-for-CLI-executions)
     1.  [Prepare an IDE](#Prepare-an-IDE)
         *   [Install PyCharm](#Install-PyCharm)
-        *   [Activating conda environment in PyCharm](#Activating-conda-environment-in-PyCharm)
+        *   [Activate conda environment in PyCharm](#Activate-conda-environment-in-PyCharm)
 *   [Useful links](#Useful-links)
 
 ## Introduction
@@ -66,7 +66,7 @@ To work on the code, we recommend installing the IDE [PyCharm Community Edition]
 
 First of all you should [download the installer](https://www.jetbrains.com/pycharm/download/) and follow the [platform specific installation instructions](https://www.jetbrains.com/help/pycharm/installation-guide.html).
 
-#### Activating conda environment in PyCharm
+#### Activate conda environment in PyCharm
 
 After the [PyCharm installation](#Install-PyCharm) and [the environment has been created](#Create-a-virtual-environment) a new folder exists in your anaconda installation. To use this environment within PyCharm you have to carry out the following steps, which are described in more detail and for all kinds of platforms and environments in the [official PyCharm docs](https://www.jetbrains.com/help/pycharm/configuring-python-interpreter.html#add_new_project_interpreter):
 
