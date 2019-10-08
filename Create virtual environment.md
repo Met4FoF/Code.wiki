@@ -1,4 +1,4 @@
-When working with Python we should always work in so-called virtual environments, in which our project specific dependencies are satisfied without poluting or breaking other projects' dependencies and to avoid breaking all our dependencies in case of an update of our Python distribution.
+When working with Python we should always work in so-called virtual environments, in which our project specific dependencies are satisfied without polluting or breaking other projects' dependencies and to avoid breaking all our dependencies in case of an update of our Python distribution.
 
 In case you have Miniconda or Anaconda installed, you can [use the provided `environment.yml`](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#creating-an-environment-from-an-environment-yml-file). Otherwise we expect you to be [managing your packages with `pip`](https://pypi.org/project/pip/), so you can [use the also provided `requirements.txt`](https://pip.pypa.io/en/stable/user_guide/#requirements-files).
 

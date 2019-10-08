@@ -33,7 +33,7 @@ The installation of a sophisticated Git GUI can drastically simplify the work wi
 
 *   [SourceTree](https://sourcetreeapp.com/)
 *   [Gitkraken](https://www.gitkraken.com/)
-*   [PyCharm Git](https://www.jetbrains.com/pycharm/download/) integration
+*   [PyCharm](https://www.jetbrains.com/pycharm/download/) Git integration
 
 ### Create a local copy of the repository
 
@@ -41,7 +41,7 @@ Once Git is installed, you are ready to [create a local copy of the repository](
 
 ### Install Miniconda
 
-We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and in this guide use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/), to create a flexible and updatable runtime environment for [Python](https://www.python.org/).
+We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and in this guide use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/), to create a flexible and updateable runtime environment for [Python](https://www.python.org/).
 
 There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html).
 
@@ -61,7 +61,7 @@ To work on the code, we recommend installing the IDE PyCharm Community Edition, 
 
 #### Install PyCharm
 
-(Comming soon: how to install and set up PyCharm)
+(Coming soon: how to install and set up PyCharm)
 
 #### Activating conda environment in PyCharm
 

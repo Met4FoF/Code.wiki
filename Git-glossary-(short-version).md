@@ -86,7 +86,7 @@ and for a general Git workflow in this image:
 
 *   ### issue
 
-    Issues are suggested improvements, tasks or questions related to the [repository](#repository). Issues can be created by anyone (for public repositories), and are moderated by repository [collaborators](#collaborator). Each issue contains its own discussion forum, can be labeled and assigned to a (N.B.: GitHub) user.
+    Issues are suggested improvements, tasks or questions related to the [repository](#repository). Issues can be created by anyone (for public repositories), and are moderated by repository [collaborators](#collaborator). Each issue contains its own discussion forum, can be labelled and assigned to a (N.B.: GitHub) user.
 
 *   ### master
 
