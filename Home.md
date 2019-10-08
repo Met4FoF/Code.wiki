@@ -51,7 +51,7 @@ In case you already have a current Python implementation running you could skip 
 
 ### Create a virtual environment
 
-We then create a virtual environment with Miniconda (alternatively using `pip`) to provide the currently needed packages of our project code. Detailed instructions and explanations you find on this wiki page.
+We then [create a virtual environment](Create-a-virtual-environment) with Miniconda (alternatively using `pip`) to provide the currently needed packages of our project's code.
 
 ### Ready for CLI executions
 
