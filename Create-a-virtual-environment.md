@@ -20,7 +20,7 @@ $ conda activate Met4FoF_Code
 
 ## Create a virtual environment for `pip`
 
-For easy environment creation with Python-integrated tools we provide a [`requirements.txt` file in the root of our repository](https://github.com/Met4FoF/Code/blob/master/requirements.txt). With this file you can create a virtual environment on your local machine as described in the [official docs of Python itself](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments).
+For easy environment creation with Python built-in tools we provide a [`requirements.txt` file in the root of our repository](https://github.com/Met4FoF/Code/blob/master/requirements.txt). With this file you can create a virtual environment on your local machine as described in the [official docs of Python itself](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments).
 
 It boils down to navigating to any folder, in which you want to create a subfolder for the virtual environment and executing
 
