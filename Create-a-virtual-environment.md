@@ -22,13 +22,19 @@ $ conda activate Met4FoF_Code
 
 For easy environment creation with Python built-in tools we provide a [`requirements.txt` file in the root of our repository](https://github.com/Met4FoF/Code/blob/master/requirements.txt). With this file you can create a virtual environment on your local machine as described in the [official docs of Python itself](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments).
 
-It boils down to navigating to any folder, in which you want to create a subfolder for the virtual environment and executing
+It boils down to navigating to any folder, in which you want to create a subfolder with the name *Met4FoF_Code* for the virtual environment and executing
 
 ```bash
 $ python3 -m venv Met4FoF_Code
 ```
 
-Then activate the fresh environment as described in the [official docs](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments), which will most likely display the environment name in front of the shell and install the project's dependencies with
+Then activate the fresh environment as described in the [official docs](https://docs.python.org/3/tutorial/venv.html#creating-virtual-environments),
+
+```bash
+$ source Met4FoF_Code/bin/activate
+```
+
+which will most likely display the environment name in front of the shell and install the project's dependencies with
 
 ```bash
 (Met4FoF_Code) $ pip install -r /PATH/TO/YOUR/CLONE/requirements.txt
