@@ -12,7 +12,7 @@
     1.  [Prepare an IDE](#Prepare-an-IDE)
         * [Install PyCharm](#Install-PyCharm)
         * [Activate conda environment in PyCharm](#Activate-conda-environment-in-PyCharm)
-* [Update your copy](#Updating-your-copy)
+* [Update your copy](#Update-your-copy)
 * [Useful links](#Useful-links)
 
 ## Introduction
@@ -107,7 +107,7 @@ $ git pull
 
 This temporarily deletes your copies of the former submodules and replaces them by
 the current versions in this repository. From then on simply use the command as
-stated in [Update your copy](#Updating-your-copy) to stay up-to-date.
+stated in [Update your copy](#Update-your-copy) to stay up-to-date.
 
 ## Useful links
 
