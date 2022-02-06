@@ -1,8 +1,8 @@
 # Welcome to the Met4FoF code wiki!
 <img align="right" alt="Met4FoF logo" src="https://avatars1.githubusercontent.com/u/40608986?s=200&v=4"/>
 
-*   [Introduction](#Introduction)
-*   [Step-by-step guide](#Step-by-step-guide)
+* [Introduction](#Introduction)
+* [Step-by-step guide](#Step-by-step-guide)
     1.  [Install Git](#Install-Git)
     1.  [Install Git Client (optional)](#Install-Git-Client-optional)
     1.  [Create local copy of the repository](#Create-local-copy-of-the-repository)
@@ -10,15 +10,16 @@
     1.  [Create a virtual environment](#Create-a-virtual-environment)
     1.  [Ready for CLI executions](#Ready-for-CLI-executions)
     1.  [Prepare an IDE](#Prepare-an-IDE)
-        *   [Install PyCharm](#Install-PyCharm)
-        *   [Activate conda environment in PyCharm](#Activate-conda-environment-in-PyCharm)
-*   [Useful links](#Useful-links)
+        * [Install PyCharm](#Install-PyCharm)
+        * [Activate conda environment in PyCharm](#Activate-conda-environment-in-PyCharm)
+* [Update your copy](#Updating-your-copy)
+* [Useful links](#Useful-links)
 
 ## Introduction
 
 Here you will be provided additional information around code writing and development in the EMPIR project 17IND12 Met4FoF.
 
-On the following pages, you will find step by step instructions for a quick start working with the project's code and useful links to help you on your way with Git and other mandatory tools for the software development in the project.
+On the following pages, you will find step-by-step instructions for a quick start working with the project's code and useful links to help you on your way with Git and other mandatory tools for the software development in the project.
 
 ## Step-by-step guide
 
@@ -46,7 +47,7 @@ Once Git is installed, you are ready to [create a local copy of the repository](
 
 We need a current [Python distribution](https://wiki.python.org/moin/PythonDistributions) and in this guide use [Miniconda](https://docs.conda.io/projects/conda/en/latest/user-guide/install/download.html#anaconda-or-miniconda), a slimmed down version of [Anaconda](https://www.anaconda.com/distribution/), to create a flexible and updateable runtime environment for [Python](https://www.python.org/).
 
-There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html). If you are running Windows and prompted during the installation whether Miniconda shall be your default Python installation, you should answer *yes* if you want to use PyCharm later as recommended.
+There are excellent [installation instructions in the official docs](https://conda.io/en/latest/miniconda.html). If you are running Windows and prompted during the installation whether Miniconda shall be your default Python installation, you should answer *yes* if you want to use PyCharm later as we recommend.
 
 In case you already have a current Python implementation running you could skip this step.
 
@@ -64,7 +65,7 @@ To work on the code, we recommend installing the IDE [PyCharm Community Edition]
 
 #### Install PyCharm
 
-First of all you should [download the installer](https://www.jetbrains.com/pycharm/download/) and follow the [platform specific installation instructions](https://www.jetbrains.com/help/pycharm/installation-guide.html).
+First you should [download the installer](https://www.jetbrains.com/pycharm/download/) and follow the [platform specific installation instructions](https://www.jetbrains.com/help/pycharm/installation-guide.html).
 
 #### Activate conda environment in PyCharm
 
@@ -76,7 +77,37 @@ After the [PyCharm installation](#Install-PyCharm) and [the environment has been
 1.  Click the + on the bottom
 1.  Choose the Met4FoF environment and submit
 
-Note that PyCharm updates the interpreter index. This can take some time. Afterwards you should be able to run the examples from the submodules and use all of the project's code.
+Note that PyCharm updates the interpreter index. This can take some time. Afterwards you should be able to run the examples from the submodules and use all the project's code.
+
+## Update your copy
+
+Whenever you want to get the latest changes, navigate into your local repository folder (i.e. `~/your/local/folder/Met4FoF_Code`) and execute the command
+
+```shell
+$ git pull
+```
+
+to get the latest version of all the official project related code.
+
+If you have not locally changed any of the files in the folders you will simply
+update all your local copies and get the latest version of all files on
+[github.com/Met4FoF/Code](https://github.com/Met4FoF/Code).
+
+### **MIGRATING FROM PREVIOUS VERSIONS**
+
+If you have a clone of this repository from prior to 17.09.2020 you have to once migrate 
+your copy. At that time we switched from using _Git submodules_ to so-called _Git 
+subtree_ mechanism. To migrate simply run the following command sequence once in the 
+repository's root directory:
+ 
+```bash
+$ git submodule deinit --all --force
+$ git pull
+```
+
+This temporarily deletes your copies of the former submodules and replaces them by
+the current versions in this repository. From then on simply use the command as
+stated in [Update your copy](#Updating-your-copy) to stay up-to-date.
 
 ## Useful links
 
