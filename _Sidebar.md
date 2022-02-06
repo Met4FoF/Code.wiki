@@ -12,4 +12,4 @@
     *   [Install PyCharm](Home#Install-PyCharm)
     *   [Activate conda environment in PyCharm](#Activate-conda-environment-in-PyCharm)
 
-## [Git Glossary](Git-glossary-short-version)
+## [Git Glossary](Git-glossary-(short-version))
