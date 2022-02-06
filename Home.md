@@ -13,6 +13,7 @@
         * [Install PyCharm](#Install-PyCharm)
         * [Activate conda environment in PyCharm](#Activate-conda-environment-in-PyCharm)
 * [Update your copy](#Update-your-copy)
+* [MIGRATE FROM PREVIOUS VERSIONS](#migrate-from-previous-versions)
 * [Useful links](#Useful-links)
 
 ## Introduction
@@ -93,7 +94,7 @@ If you have not locally changed any of the files in the folders you will simply
 update all your local copies and get the latest version of all files on
 [github.com/Met4FoF/Code](https://github.com/Met4FoF/Code).
 
-### **MIGRATING FROM PREVIOUS VERSIONS**
+### **MIGRATE FROM PREVIOUS VERSIONS**
 
 If you have a clone of this repository from prior to 17.09.2020 you have to once migrate 
 your copy. At that time we switched from using _Git submodules_ to so-called _Git 
