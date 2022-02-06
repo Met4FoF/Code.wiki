@@ -74,9 +74,7 @@ After the [PyCharm installation](#Install-PyCharm) and [the environment has been
 1.  In the navigation list on the list, go to "Project: <your_folder_name>"
 1.  In *Project Interpreter* click on "Show all" in the drop-down menu
 1.  Click the + on the bottom
-1.  Choose the Met4FoF environment
-1.  Back in the main *Preferences* window, go to *Project Structure*
-1.  Activate the folders "agentMET4FOF", "Met4FoF-SmartUpUnit" and the folder "PyDynamic" as *Source*
+1.  Choose the Met4FoF environment and submit
 
 Note that PyCharm updates the interpreter index. This can take some time. Afterwards you should be able to run the examples from the submodules and use all of the project's code.
 
